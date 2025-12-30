@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>My Supabase App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div id="auth-section">
+  <h2>Login / Signup</h2>
+  <input id="email" type="email" placeholder="Email" />
+  <input id="password" type="password" placeholder="Password" />
+  <button id="signup-btn">Sign Up</button>
+  <button id="login-btn">Log In</button>
+</div>
+
+<div id="dashboard" style="display:none;">
+  <h2>Dashboard</h2>
+  <button id="logout-btn">Logout</button>
+
+  <h3>Save a Message</h3>
+  <input id="message-input" placeholder="Type something..." />
+  <button id="save-message-btn">Save</button>
+
+  <h3>Your Messages</h3>
+  <div id="messages-list"></div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="script.js"></script>
+</body>
+</html>
